@@ -23,6 +23,7 @@ Once the phrase is copied, click next.
 Write the recovery phrase in the same order that it was given to you.
 Click finish.
 The wallet will install and open automatically, now just wait for it to sync.
+
 ![](https://i.imgur.com/UdM4uuM.png)
 
 Be patient this may take a while.
