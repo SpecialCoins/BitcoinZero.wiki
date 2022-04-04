@@ -1,4 +1,6 @@
-This guide has been created, taking as an example a collateral of 1000bzx, it is not the real collateral, confirm which collateral you need, before starting the configuration.
+This guide has been created, taking as an example a collateral of 1000 BZX, it is not the real collateral, confirm which collateral you need, before starting the configuration.
+
+[DownloadWallet](https://github.com/SpecialCoins/BitcoinZero/releases/)
 
 **## Collateral 100K BZX.**
 
@@ -111,11 +113,12 @@ This is the address where masternode payments will go.
 exapmle:
 XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
 
-**## "Important"** make sure you send funds to the payment address, in order for your masternode to work, it is necessary to pay the network fees of the rewards.
 
 i: feeSourceAddress - Address that cointais enough coins for transaction fee
 example: 
 XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
+
+**## "Important"** make sure you send some funds to feeSourceAddress, in order for your masternode to work, you need to pay the rewards network fees.
 
 ### STEP 6
 ### Create MN line:
