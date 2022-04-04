@@ -109,6 +109,8 @@ This is the address where masternode payments will go.
 exapmle:
 XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
 
+**## "Important"** make sure you send funds to the payment address, in order for your masternode to work, it is necessary to pay the network fees of the rewards.
+
 i: feeSourceAddress - Address that cointais enough coins for transaction fee
 example: 
 XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
