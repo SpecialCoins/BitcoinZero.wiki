@@ -106,7 +106,7 @@ g: operatorReward - leave this empty with 0
 example:
 0
 
-h. payoutAddress
+h: payoutAddress
 This is the address where masternode payments will go.
 exapmle:
 XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
