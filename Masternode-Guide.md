@@ -1,5 +1,7 @@
 This guide has been created, taking as an example a collateral of 1000bzx, it is not the real collateral, confirm which collateral you need, before starting the configuration.
 
+**## Collateral 100K BZX.**
+
 It is recommended to create a text document, where we can paste the values ​​that we will need to later create our mastrenode line.
 
 ### STEP 1
