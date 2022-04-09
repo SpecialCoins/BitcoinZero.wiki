@@ -1,4 +1,3 @@
-This guide has been created, taking as an example a collateral of 1000 BZX, it is not the real collateral, confirm which collateral you need, before starting the configuration.
 
 [DownloadWallet](https://github.com/SpecialCoins/BitcoinZero/releases/)
 
@@ -10,7 +9,7 @@ It is recommended to create a text document, where we can paste the values â€‹â€
 ### A:
 ### Create new address:
 
-Your collateral address is where you will store your 1000 BZX.
+Your collateral address is where you will store your 100000 BZX.
 You can create the collateral address in two ways: using the Receive tab or in the Debug Window.
 -Receive tab:
 Click the Receive tab. Enter a label for your collateral address in the Label field and click Request Payment.
