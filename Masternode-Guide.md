@@ -38,7 +38,7 @@ XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
 ### STEP 2
 ### Send funds:
 
-In single transaction, send exactly 1000 BZX into the masternode collateral
+In single transaction, send exactly 100000 BZX into the masternode collateral
 
 ![](https://i.imgur.com/z3Q6n3H.png)
 
