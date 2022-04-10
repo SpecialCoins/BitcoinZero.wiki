@@ -136,6 +136,9 @@ example:
 ### Step 7
 ### Registering your masternode:
 
+If your wallet is encrypted, you must unlock it before doing this step.
+Type in the console walletpassphrase password 9999 and press enter, now your wallet is unlocked.
+
 Once you have done all the above, you can now register your masternode with the following command:
 protx register copy and paste the Masternode line
 
