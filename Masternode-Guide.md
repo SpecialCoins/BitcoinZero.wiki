@@ -149,10 +149,10 @@ protx register 9c87009327a606f1c916f41dfd1502c8954b2821986ed2ff83d9d321251364ef 
 
 If everything went well, you will see something similar to this
 
-![](https://i.imgur.com/Nx1omaH.png)
+![](https://i.imgur.com/aLhV6Bv.png)
 
 Once the transaction is confirmated, the node you should appear in the masternodes tab
 
-![](https://i.imgur.com/aLhV6Bv.png)
+![](https://i.imgur.com/INHbxS5.png)
 
 ![](https://i.imgur.com/ZtdG6HY.png)   _The Bitcoin Zero Team_
