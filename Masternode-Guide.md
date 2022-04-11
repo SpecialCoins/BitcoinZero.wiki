@@ -127,9 +127,10 @@ Each value that we paste will be separated from the next by a space.
 The order is as follows:
 
 collateralHash collateralIndex ipAndPort ownerAddress operatorPubKey votingAddress operatorReward payoutAddress feeSourceAddress
+Replace IP:PORT with random values that have not been yet used.
 
 example:
-9c87009327a606f1c916f41dfd1502c8954b2821986ed2ff83d9d321251364ef 1 1.2.3.4:29301 XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3 881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec "" 0 XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
+9c87009327a606f1c916f41dfd1502c8954b2821986ed2ff83d9d321251364ef IP:PORT XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3 881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec "" 0 XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
 
 ![](https://i.imgur.com/WYBQ0Rq.png)
 
