@@ -91,6 +91,9 @@ c: ipAndPort - freely chosen random IP:PORT
 example:
 1.2.3.4:29301
 
+## Imortant: never use same ip:port that are already on list 
+it may make the tx, but mn will not ever come online.
+
 d: ownerAddress - proof that you own the node, any address from your wallet.dat, do no use thi address to anyother purpose
 example:
 XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3
