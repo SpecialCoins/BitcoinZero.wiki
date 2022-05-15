@@ -22,7 +22,9 @@ Implementation in the BZX wallet, of the technology of creating Masternodes in a
 ## What is PayBOXX?
 
 PayBOXX is a web browser payment channel for comfortable shopping with various cryptocurrencies.
-It could be seen as a PayPal of cryptoindustry — while in alpha we have released fundamental features, we are currently working on extended functionality to allow using PayBOXX in 3rd party websites and real life businesses. BCZ team also plans to extend the functionality within the app itself, however, the main focus these days is on bringing use cases to the service.
+It could be seen as a PayPal of cryptoindustry — while in alpha we have released fundamental features, we are currently working on extended functionality to allow using PayBOXX in 3rd party websites and real life businesses. 
+
+BZX team also plans to extend the functionality within the app itself, however, the main focus these days is on bringing use cases to the service.
 
 ## PayBOXX mobile application
 
