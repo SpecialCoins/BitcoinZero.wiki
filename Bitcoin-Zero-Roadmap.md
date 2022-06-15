@@ -7,6 +7,30 @@
 ![](https://i.imgur.com/Vr89lif.png)
 
 Bitcoin Zero listing on new exchange.
+## Objective achieved, BZX has 3 new pairs in Cratex.
+[BZX/BTC](https://cratex.io/index.php?pair=BZX/BTC)      [BZX/LTC](https://cratex.io/index.php?pair=BZX/LTC)      [BZX/USDT](https://cratex.io/index.php?pair=BZX/USDT)
+
+
+***
+
+# Web Wallet
+
+![](https://i.imgur.com/9YUlBiE.png)
+
+Cloud-hosted BZX wallet.
+You will be able to manage your BZX funds, also with your mobile device, always having control, with your private key.
+## Objective achieved.    
+![](https://i.imgur.com/6Ef0Rcl.png?1)
+
+[Web Wallet](https://bzx.ccore.online/web_wallet)
+
+***
+
+# SWAP
+![](https://i.imgur.com/XSPNIuf.png?1)
+
+We merge our currencies into BZX.
+GXX and BCZ will become BZX, this will allow us to focus on a single objective, we will reduce costs and increase our working capital and market capitalization.
 
 ***
 
@@ -14,22 +38,6 @@ Bitcoin Zero listing on new exchange.
 ![](https://i.imgur.com/E48PqEv.png?1)
 
 Implementation in the BZX wallet, of the technology of creating Masternodes in a Click, to facilitate the adoption of BZX for everyone.
-
-***
-# PayBOXX mobile application.
-![](https://i.imgur.com/V2anWiY.png?1)
-
-## What is PayBOXX?
-
-PayBOXX is a web browser payment channel for comfortable shopping with various cryptocurrencies.
-It could be seen as a PayPal of cryptoindustry — while in alpha we have released fundamental features, we are currently working on extended functionality to allow using PayBOXX in 3rd party websites and real life businesses. 
-
-BZX team also plans to extend the functionality within the app itself, however, the main focus these days is on bringing use cases to the service.
-
-## PayBOXX mobile application
-
-While we had an option to add PayBOXX to iOS App Store and Android Google Play, we have concluded that both of those have significant initial approval and update time associated with moderation.
-It is critical for cryptoindustry to be able to release updates associated with bugs as soon as possible. However, we still wanted our users to have an app, therefore, we have adjusted code to make PayBOXX look good on your phone as an app! And today we will show you how to install it on your phone in 30 seconds.
 
 ***
 
