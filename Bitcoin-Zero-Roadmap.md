@@ -7,7 +7,7 @@
 ![](https://i.imgur.com/Vr89lif.png)
 
 Bitcoin Zero listing on new exchange.
-## Objective achieved, BZX has 3 new pairs in Cratex.
+## Objective completed, BZX has 3 new pairs in Cratex.
 [BZX/BTC](https://cratex.io/index.php?pair=BZX/BTC)      [BZX/LTC](https://cratex.io/index.php?pair=BZX/LTC)      [BZX/USDT](https://cratex.io/index.php?pair=BZX/USDT)
 
 
@@ -19,7 +19,7 @@ Bitcoin Zero listing on new exchange.
 
 Cloud-hosted BZX wallet.
 You will be able to manage your BZX funds, also with your mobile device, always having control, with your private key.
-## Objective achieved.    
+## Objective completed.    
 ![](https://i.imgur.com/6Ef0Rcl.png?1)
 
 [Web Wallet](https://bzx.ccore.online/web_wallet)
