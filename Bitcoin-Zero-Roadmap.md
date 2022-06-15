@@ -60,11 +60,32 @@ Lightweight means you don't have to download the blockchains of the assets you h
 Decentralized means access to your assets is supported and guarnanteed by a decentralized network of independent nodes, not by any single entity whose failure could prevent you from accessing your assets.
 
 ***
+
+# PoS Technology Implementation
+
+![](https://i.imgur.com/CpTuSag.png?1)
+
+In this update of BZX is added Proof of Stake (PoS) is an alternative consensus mechanism that delegates control of the network to Bitcoin Zero owners.
+Advantages of PoS
+
+Much of the impetus for PoS is to avoid the enormous amount of energy that PoW demands while preserving the same level and some say even higher level of security offered by PoW that could produce cleverly designed incentive mechanisms.
+
+***
+
+# Cold Staking
+
+![](https://i.imgur.com/gjdHdqk.png)
+
+Betting your BZX will be possible, after the PoS implementation, we will be able to delegate our Bitcoin Zero, directly in our wallet, to get rewards without the need to move our funds as well as without energy consumption, since it is not necessary to keep the wallet open.
+
+***
+
 # New exchange.
 ![](https://i.imgur.com/Vr89lif.png)
 
 Bitcoin Zero listing on new exchange.
 
 ***
+
 # MUCH MORE TO COME
 _The Bitcoin Zero Team_
