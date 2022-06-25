@@ -14,15 +14,15 @@ protx register_fund "Address_for_collateral" "ip:port" "ownerAddress" "operatorP
 
 To do this, we need to create three addresses in our BZX wallet.
 
-1 Collateral
+1 Address_for_collateral
 
 Example: XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
 
-2 Owner
+2 ownerAddress
 
 Example: XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3
 
-3 Payout
+3 payoutAddress
 
 Example: XTdctpL571PMuE9GvvKPabX6fhpmrkwdR2
 
@@ -48,11 +48,11 @@ bls generate, press enter.
 ![](https://i.imgur.com/dbCVnB9.png)
 
 The output will be similar to this:
-  "secret": "10874296f0e680a469869a7bf0247ffa0a9d4e343662d71b39485fc5c97a807f"
+  "secret": "10874296f0e680a469869a7bf0247ffa0a9d4e343662d71b39485fc5c97a807f"  <-- ignore this value
 
-  "public": "881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec"
+  "public": "881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec"  <-- this value we will need 
   
-Example:
+Example for operatorPubKey:
 
 881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec <-- use this one for protx command in step 5e
 
