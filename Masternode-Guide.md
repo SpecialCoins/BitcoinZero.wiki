@@ -7,6 +7,7 @@ It is recommended to create a text document, where we can paste the values â€‹â€
 
 Configuring our masternode is as simple as creating our masternode line.
 This is the format:
+
 protx register_fund "Address_for_collateral" "ip:port" "ownerAddress" "operatorPubKey" "payoutAddress"
 
 ## **Step 1.**
