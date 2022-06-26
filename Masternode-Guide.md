@@ -54,7 +54,7 @@ The output will be similar to this:
   
 Example for operatorPubKey:
 
-881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec <-- use this one for protx command in step 5e
+881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec <-- use this one for protx command in step 4
 
 
 ## **STEP 4.**
