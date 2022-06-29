@@ -25,7 +25,7 @@ Example: XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3
 
 3 payout Address
 
-Example: XQ4D895ip3zm2NtD7VfB11QXh4Zg21Y7dY
+Example: XTdctpL571PMuE9GvvKPabX6fhpmrkwdR2
 
 ![](https://i.imgur.com/CmMWMiS.png)
 
@@ -67,7 +67,7 @@ protx register_fund "Address_for_collateral" "ip:port" "ownerAddress" "operatorP
 
 It should look like this:
 
-protx register_fund XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza 1.2.3. 4:29301 XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3 881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec XQ4D895ip3zm2NtD7VfB11QXh4Zg21Y7dY
+protx register_fund XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza 1.2.3. 4:29301 XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3 881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec XTdctpL571PMuE9GvvKPabX6fhpmrkwdR2
 
 Each value must be separated by a space and without quotation marks.
 
