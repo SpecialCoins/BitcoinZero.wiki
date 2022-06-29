@@ -8,22 +8,24 @@ It is recommended to create a text document, where we can paste the values â€‹â€
 Configuring our masternode is as simple as creating our masternode line.
 This is the format:
 
-protx register "ip:port" "collateralAddress" "ownerAddress" "operatorPubKey"
+protx register_fund "ip:port" "collateralAddress" "ownerAddress" "operatorPubKey" "payoutAddress"
 
 
 ## **Step 1.**
 
-To do this, we need to create two addresses in our BZX wallet.
+To do this, we need to create three addresses in our BZX wallet.
 
 1 Address_for_collateral
 
 Example: XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza
 
-2 ownerAddress
+2 owner Address
 
 Example: XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3
 
+3 payout Address
 
+Example: XQ4D895ip3zm2NtD7VfB11QXh4Zg21Y7dY
 
 ![](https://i.imgur.com/CmMWMiS.png)
 
@@ -37,6 +39,7 @@ Example: 1.2.3.4:29301
 
 
 ## **STEP 3.**
+
 ## **Create Publickey:**
 
 Go to Help > Debug Window > Console and type in:
@@ -45,6 +48,7 @@ bls generate, press enter.
 ![](https://i.imgur.com/dbCVnB9.png)
 
 The output will be similar to this:
+
   "secret": "10874296f0e680a469869a7bf0247ffa0a9d4e343662d71b39485fc5c97a807f"  <-- ignore this value
 
   "public": "881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec"  <-- this value we will need 
@@ -59,11 +63,11 @@ Example for operatorPubKey:
 ## **We now have the values we need to create our Masternode line.**
 
 Copy and paste the values as shown in the configuration line:
-protx register "Address_for_collateral" "ip:port" "ownerAddress" "operatorPubKey"
+protx register_fund "Address_for_collateral" "ip:port" "ownerAddress" "operatorPubKey" "payoutAddress"
 
 It should look like this:
 
-protx register XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza 1.2.3. 4:29301 XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3 881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec
+protx register_fund XMqfRDgCxRwVHnXoL95ddB3L57n7AQ2Nza 1.2.3. 4:29301 XQP2odHoYGDUo33y5bxxjM6ipYqDnB8DE3 881e2f24abd7010fb5a731619534057c31acc604c86e2fb6e42becf0a24859d7ad7ffdb3c8ab985147cf69634b3abfec XQ4D895ip3zm2NtD7VfB11QXh4Zg21Y7dY
 
 Each value must be separated by a space and without quotation marks.
 
