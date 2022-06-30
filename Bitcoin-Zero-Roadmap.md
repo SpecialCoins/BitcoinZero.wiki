@@ -19,6 +19,8 @@ Bitcoin Zero listing on new exchange.
 We merge our currencies into BZX.
 GXX and BCZ will become BZX, this will allow us to focus on a single objective, we will reduce costs and increase our working capital and market capitalization.
 
+## Swap completed.
+
 
 ***
 
