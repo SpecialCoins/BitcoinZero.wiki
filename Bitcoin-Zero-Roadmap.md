@@ -85,4 +85,5 @@ Bitcoin Zero listing on new exchange.
 ***
 
 # MUCH MORE TO COME
-_The Bitcoin Zero Team_
+
+![](https://i.imgur.com/ZtdG6HY.png)            _The Bitcoin Zero Team_
