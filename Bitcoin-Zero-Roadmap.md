@@ -13,21 +13,21 @@ Bitcoin Zero listing on new exchange.
 
 ***
 
+# SWAP
+![](https://i.imgur.com/XSPNIuf.png?1)
+
+We merge our currencies into BZX.
+GXX and BCZ will become BZX, this will allow us to focus on a single objective, we will reduce costs and increase our working capital and market capitalization.
+
+
+***
+
 # Web Wallet
 
 ![](https://i.imgur.com/9YUlBiE.png)
 
 Cloud-hosted BZX wallet.
 You will be able to manage your BZX funds, also with your mobile device, always having control, with your private key.
-
-
-***
-
-# SWAP
-![](https://i.imgur.com/XSPNIuf.png?1)
-
-We merge our currencies into BZX.
-GXX and BCZ will become BZX, this will allow us to focus on a single objective, we will reduce costs and increase our working capital and market capitalization.
 
 ***
 
