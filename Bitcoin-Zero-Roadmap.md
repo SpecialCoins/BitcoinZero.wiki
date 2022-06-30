@@ -19,10 +19,7 @@ Bitcoin Zero listing on new exchange.
 
 Cloud-hosted BZX wallet.
 You will be able to manage your BZX funds, also with your mobile device, always having control, with your private key.
-## Objective completed.    
-![](https://i.imgur.com/6Ef0Rcl.png?1)
 
-[Web Wallet](https://bzx.ccore.online/web_wallet)
 
 ***
 
